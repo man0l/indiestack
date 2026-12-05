@@ -27,7 +27,10 @@ export function collectorScript(): string {
   return `(function(){
   var s=document.currentScript;
   if(!s) return;
+  // Tag managers (GTM Custom HTML) re-create the <script> and drop data-*
+  // attributes; the src survives, so the token can also ride in ?site=.
   var site=s.getAttribute("data-site")||"";
+  if(!site){try{site=new URL(s.src).searchParams.get("site")||"";}catch(_){}}
   if(!site) return;
   if(document.visibilityState==="prerender") return;
   var o=new URL(s.src).origin;

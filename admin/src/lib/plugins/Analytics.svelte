@@ -313,7 +313,7 @@
               <summary class="flex cursor-pointer list-none items-center gap-1 text-xs text-muted-foreground hover:text-foreground [&::-webkit-details-marker]:hidden">
                 tracking snippet <ChevronDownIcon class="size-3.5 transition-transform group-open:rotate-180" />
               </summary>
-              <CopyBlock label="paste into every page's <head>" text={s.snippet} copyLabel="copy snippet" />
+              <CopyBlock label="paste into every page's <head> (or a Google Tag Manager Custom HTML tag)" text={s.snippet} copyLabel="copy snippet" />
             </details>
           </div>
         {/each}
