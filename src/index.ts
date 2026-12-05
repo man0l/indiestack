@@ -456,7 +456,7 @@ async function handle(request: Request, env: Env): Promise<Response> {
             appstore: await dailyForSite(env.DB, site.id, sinceDay),
             social: await socialForSite(env.DB, site.id, sinceDay),
             share: shareBySite.get(site.id) ?? { on: false, url: null },
-            snippet: `<script defer src="${origin}/a.js" data-site="${site.token}"><\/script>`,
+            snippet: `<script defer src="${origin}/a.js?site=${site.token}"><\/script>`,
           });
         }
         return out;
