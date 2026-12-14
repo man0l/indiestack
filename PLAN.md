@@ -90,7 +90,7 @@ One Worker. Copy-paste folders under `src/`. Each plugin exports a `Plugin` and 
 - **templates/** — one-click HTTPS/SSH/DNS/SSL/domain monitors
 - **index.ts** — Worker entry · **ui.ts** — page chrome only
 
-Caps: 20 HTTP monitors, 20 jobs, 10 log sources, 10 deploy targets, 3 analytics sites, 5 agent tokens. Default HTTP interval 5 min. Heartbeat grace default 2 min. Alert on first missed beat (grace is the buffer).
+Caps: 20 HTTP monitors, 20 jobs, 10 log sources, 10 deploy targets, 10 analytics sites, 5 agent tokens. Default HTTP interval 5 min. Heartbeat grace default 2 min. Alert on first missed beat (grace is the buffer).
 
 ## Alerts
 

@@ -126,7 +126,7 @@ export const analytics: Plugin = {
         n: number;
       }>();
       if ((count?.n ?? 0) >= MAX_ANALYTICS_SITES) {
-        return redirect("/admin?msg=max%203%20analytics%20sites");
+        return redirect(`/admin?msg=max%20${MAX_ANALYTICS_SITES}%20analytics%20sites`);
       }
       await env.DB.prepare(
         "INSERT INTO analytics_sites (id, name, token, created_at, id_mode) VALUES (?, ?, ?, ?, ?)",

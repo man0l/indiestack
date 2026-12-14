@@ -1,6 +1,6 @@
 import { trunc } from "../kernel/util";
 
-export const MAX_ANALYTICS_SITES = 3;
+export const MAX_ANALYTICS_SITES = 10;
 export const MAX_HITS_PER_SITE_DAY = 2000;
 export const MAX_PATH = 200;
 
